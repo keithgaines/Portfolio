@@ -4,24 +4,18 @@ const Intro = () => {
   return (
     <section className="hero">
       <div className="hero-content">
-        <p className="hero-eyebrow">Full Stack Engineer · Backend Focused</p>
+        <p className="hero-eyebrow">Senior Application Engineer · Backend & Data Systems</p>
 
         <h1>
-          I build operational platforms, APIs, and production-ready web systems.
+          I build APIs, data workflows, and useful business applications.
         </h1>
 
         <p className="hero-subtitle">
-          I’m Keith Gaines, a full stack engineer focused on backend services,
-          data-driven workflows, cloud deployment, and maintainable frontend
-          architecture across React, .NET, PostgreSQL, Azure, and AWS.
+          I’m Keith Gaines. My current focus is backend systems that process,
+          validate, and reconcile data from multiple sources. My project work
+          also spans React and TypeScript interfaces, .NET APIs, relational
+          databases, and cloud delivery.
         </p>
-
-        <div className="hero-meta">
-          <p>
-            Production engineering experience since 2021 · Web development
-            foundation since 2010
-          </p>
-        </div>
 
         <div className="hero-links">
           <a
