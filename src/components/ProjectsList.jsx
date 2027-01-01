@@ -5,7 +5,7 @@ const projectsData = [
   {
     title: "PaymentsOps — Payment Operations Platform",
 
-    imageSrc: "/images/paymentops.png",
+    imageSrc: "/images/portfolio-paymentsops-current.jpg",
 
     githubLink: "https://github.com/keithgaines/PaymentsOps",
 
@@ -26,10 +26,12 @@ const projectsData = [
   {
     title: "Photosnap Platform Modernization",
 
-    imageSrc: "/images/photosnap.png",
+    imageSrc: "/images/portfolio-photosnap-current.jpg",
 
     githubLink:
       "https://github.com/keithgaines/Photosnap-Platform-Modernization",
+
+    liveSiteLink: "https://photosnapchallenge.vercel.app/",
 
     technologiesUsed:
       "React, TypeScript, Vite, Static Rendering, Vercel",
@@ -44,7 +46,7 @@ const projectsData = [
   {
     title: "Galleria — Interactive Art Gallery Experience",
 
-    imageSrc: "/images/galleria.png",
+    imageSrc: "/images/portfolio-galleria-current.jpg",
 
     githubLink: "https://github.com/keithgaines/GalleriaSlideshow",
 
