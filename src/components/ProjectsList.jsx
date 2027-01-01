@@ -18,7 +18,7 @@ const projectsData = [
       "Payments teams need a clear way to review transaction activity, find merchant context, and investigate operational issues.",
 
     solution:
-      "Built dashboard views and API capabilities for merchants, transactions, and analytics, including transaction filtering, KPI reporting, and investigation workflows. This portfolio project demonstrates the application design and workflows without claiming to be a live production payments system.",
+      "Built dashboard views and API capabilities for merchants, transactions, and analytics, including transaction filtering, KPI reporting, and investigation workflows. The project demonstrates operational UI, backend API, and workflow design.",
 
     featured: true,
   },
