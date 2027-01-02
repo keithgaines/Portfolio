@@ -23,12 +23,14 @@ const projectsData = [
       "Built dashboard views and API capabilities for merchants, transactions, and analytics, including transaction filtering, KPI reporting, and investigation workflows. The demo uses seeded transaction and merchant data to demonstrate API integration, relational data modeling, and operational workflow design.",
 
     featured: true,
+    caseStudyLink: "#paymentsops-case-study",
   },
 
   {
     title: "Photosnap Platform Modernization",
 
     specialty: "Platform modernization",
+    caseStudyLink: "#photosnap-case-study",
 
     imageSrc: "/images/portfolio-photosnap-current.jpg",
 
