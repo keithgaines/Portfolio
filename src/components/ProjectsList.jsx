@@ -48,7 +48,7 @@ const projectsData = [
   },
 
   {
-    title: "StreamerOps — Stream Scheduler",
+    title: "StreamerOps MVP — Stream Scheduler",
     specialty: "Privacy-first product engineering",
     liveSiteLink: "https://streamerops-mvp.vercel.app/schedule",
     technologiesUsed: "Next.js, React, TypeScript, Vercel, GitHub Actions",
