@@ -5,6 +5,7 @@ const Project = ({
   imageSrc = "",
   githubLink = null,
   specialty = "",
+  caseStudyLink = null,
   liveSiteLink = null,
   technologiesUsed = "",
   problem = "",
@@ -30,6 +31,10 @@ const Project = ({
             <a href={githubLink} target="_blank" rel="noreferrer">
               View Code
             </a>
+          )}
+
+          {caseStudyLink && (
+            <a href={caseStudyLink}>Case Study</a>
           )}
 
           {liveSiteLink && (
