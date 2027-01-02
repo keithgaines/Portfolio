@@ -16,7 +16,6 @@ const Intro = () => {
         </p>
         <div className="hero-links">
           <a href="#projects">Explore Engineering Projects</a>
-          <a href="#experience">Professional Experience</a>
           <a href="https://github.com/keithgaines" target="_blank" rel="noreferrer">GitHub</a>
           <a href="https://www.linkedin.com/in/keithgaines/" target="_blank" rel="noreferrer">LinkedIn</a>
         </div>
