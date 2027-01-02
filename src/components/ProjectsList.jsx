@@ -50,6 +50,7 @@ const projectsData = [
   {
     title: "StreamerOps MVP — Stream Scheduler",
     specialty: "Privacy-first product engineering",
+    imageSrc: "/images/StreamerOps%20%E2%80%94%20Stream%20scheduler.png",
     liveSiteLink: "https://streamerops-mvp.vercel.app/schedule",
     technologiesUsed: "Next.js, React, TypeScript, Vercel, GitHub Actions",
     problem:
