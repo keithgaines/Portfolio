@@ -5,6 +5,8 @@ const projectsData = [
   {
     title: "PaymentsOps — Payment Operations Platform",
 
+    specialty: "Backend & operational systems",
+
     imageSrc: "/images/portfolio-paymentsops-current.jpg",
 
     githubLink: "https://github.com/keithgaines/PaymentsOps",
@@ -18,13 +20,15 @@ const projectsData = [
       "Payments teams need a clear way to review transaction activity, find merchant context, and investigate operational issues.",
 
     solution:
-      "Built dashboard views and API capabilities for merchants, transactions, and analytics, including transaction filtering, KPI reporting, and investigation workflows. The project demonstrates operational UI, backend API, and workflow design.",
+      "Built dashboard views and API capabilities for merchants, transactions, and analytics, including transaction filtering, KPI reporting, and investigation workflows. The demo uses seeded transaction and merchant data to demonstrate API integration, relational data modeling, and operational workflow design.",
 
     featured: true,
   },
 
   {
     title: "Photosnap Platform Modernization",
+
+    specialty: "Platform modernization",
 
     imageSrc: "/images/portfolio-photosnap-current.jpg",
 
@@ -44,7 +48,19 @@ const projectsData = [
   },
 
   {
+    title: "StreamerOps MVP — Stream Scheduler",
+    specialty: "Privacy-first product engineering",
+    liveSiteLink: "https://streamerops-mvp.vercel.app/schedule",
+    technologiesUsed: "Next.js, React, TypeScript, Vercel, GitHub Actions",
+    problem:
+      "Streamers need to plan weekly broadcasts and preview community announcements without connecting accounts or introducing unnecessary data storage.",
+    solution:
+      "Built a synthetic-data scheduler with manual timezone selection and simulated Discord announcements. The demo has no accounts, durable storage, or real publishing, and runs on free infrastructure.",
+  },
+  {
     title: "Galleria — Interactive Art Gallery Experience",
+
+    specialty: "Responsive frontend engineering",
 
     imageSrc: "/images/portfolio-galleria-current.jpg",
 
@@ -69,15 +85,15 @@ const ProjectsList = () => {
   const rest = projectsData.filter((p) => !p.featured);
 
   return (
-    <section className="projects">
+    <section className="projects" id="projects" aria-labelledby="projects-title">
       <div className="section-heading">
         <p className="section-eyebrow">Selected Projects</p>
 
-        <h2>Work & Case Studies</h2>
+        <h2 id="projects-title">Selected engineering projects</h2>
 
         <p className="section-description">
-          Projects spanning payment operations tooling, web platform
-          modernization, and interactive frontend development.
+          Portfolio case studies in operational systems, application modernization,
+          privacy-first product design, and responsive interfaces.
         </p>
       </div>
 
