@@ -14,13 +14,13 @@ const projectsData = [
     liveSiteLink: "https://payments-operations-platform.vercel.app/",
 
     technologiesUsed:
-      "Next.js, React, TypeScript, ASP.NET Core, PostgreSQL",
+      "Next.js, React, TypeScript, ASP.NET Core, EF Core, Neon PostgreSQL, Vercel",
 
     problem:
       "Payments teams need a clear way to review transaction activity, find merchant context, and investigate operational issues.",
 
     solution:
-      "Built dashboard views and API capabilities for merchants, transactions, and analytics, including transaction filtering, KPI reporting, and investigation workflows. The demo uses seeded transaction and merchant data to demonstrate API integration, relational data modeling, and operational workflow design.",
+      "Built a dashboard for filtering transactions, reviewing merchant risk, and investigating payment exceptions. The dashboard and API now use the same seeded data for transaction details and summary metrics.",
 
     featured: true,
     caseStudyLink: "#paymentsops-case-study",
