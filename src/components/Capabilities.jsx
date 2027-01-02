@@ -9,21 +9,21 @@ const capabilityGroups = [
       "ASP.NET Core",
       "Entity Framework Core",
       "PostgreSQL",
-      "Operational Data Modeling",
+      "Relational Data Modeling",
       "Authentication & Authorization",
     ],
   },
 
   {
-    title: "Frontend Engineering",
+    title: "Data Engineering",
 
     items: [
-      "React",
-      "Next.js",
-      "TypeScript",
-      "Responsive UI Architecture",
-      "Accessibility-Focused Interfaces",
-      "State Management",
+      "Multi-source Data Processing",
+      "Data Validation & Reconciliation",
+      "SQL Performance Optimization",
+      "Data Integrity & Audit Controls",
+      "Enterprise System Integration",
+      "Application Services",
     ],
   },
 
@@ -41,12 +41,12 @@ const capabilityGroups = [
   },
 
   {
-    title: "Operational Systems",
+    title: "Full-Stack & Operational Systems",
 
     items: [
+      "React, Next.js & TypeScript",
+      "Responsive UI Architecture",
       "Transaction Investigation Workflows",
-      "Analytics Dashboards",
-      "Merchant Operations Tooling",
       "Performance Optimization",
       "Production Troubleshooting",
       "Infrastructure Support",
@@ -63,8 +63,8 @@ const Capabilities = () => {
         <h2>Systems, Platforms, and Operational Tooling</h2>
 
         <p className="section-description">
-          Experience building and supporting applications across frontend,
-          backend, cloud infrastructure, and operational workflows.
+          Backend and data systems supported by cloud infrastructure, automation,
+          and full-stack delivery.
         </p>
       </div>
 

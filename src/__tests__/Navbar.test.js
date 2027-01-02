@@ -1,17 +1,9 @@
-import { render, screen } from "@testing-library/react";
+import { render, screen, within } from "@testing-library/react";
 import App from "../App";
 
-test("renders navbar with external links", () => {
+test("hero includes professional profile links", () => {
   render(<App />);
-
-  const linkedin = screen.getByRole("link", {
-    name: /linkedin/i
-  });
-
-  const github = screen.getByRole("link", {
-    name: /github/i
-  });
-
-  expect(linkedin).toHaveAttribute("href", expect.stringContaining("linkedin"));
-  expect(github).toHaveAttribute("href", expect.stringContaining("github"));
+  const hero = within(screen.getByRole("region", { name: "Keith Gaines" }));
+  expect(hero.getByRole("link", { name: "GitHub" })).toHaveAttribute("href", "https://github.com/keithgaines");
+  expect(hero.getByRole("link", { name: "LinkedIn" })).toHaveAttribute("href", "https://www.linkedin.com/in/keithgaines/");
 });

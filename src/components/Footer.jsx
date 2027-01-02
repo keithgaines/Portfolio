@@ -8,8 +8,8 @@ const Footer = () => {
           <h3>Keith Gaines</h3>
 
           <p>
-            Senior Application Engineer focused on backend APIs, data workflows,
-            and full-stack business applications.
+            Senior Application Engineer specializing in backend engineering,
+            data-intensive applications, and cloud delivery.
           </p>
         </div>
 

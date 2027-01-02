@@ -1,8 +1,8 @@
-import { render, screen } from '@testing-library/react';
-import App from './App';
+import { render, screen } from "@testing-library/react";
+import App from "./App";
 
-test("renders portfolio app without crashing", () => {
+test("renders portfolio identity and current professional role", () => {
   render(<App />);
-  const linkElement = screen.getByText(/i'm keith/i);
-  expect(linkElement).toBeInTheDocument();
+  expect(screen.getByRole("heading", { level: 1, name: "Keith Gaines" })).toBeInTheDocument();
+  expect(screen.getByRole("heading", { name: "Senior Application Engineer" })).toBeInTheDocument();
 });

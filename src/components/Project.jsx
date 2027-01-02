@@ -3,7 +3,8 @@ import React from "react";
 const Project = ({
   title = "",
   imageSrc = "",
-  githubLink = "#",
+  githubLink = null,
+  specialty = "",
   liveSiteLink = null,
   technologiesUsed = "",
   problem = "",
@@ -19,19 +20,21 @@ const Project = ({
     <article className={`project ${featured ? "project-featured" : ""}`}>
       <div className="project-header">
         <div>
-          <p className="project-label">Engineering Case Study</p>
+          <p className="project-label">{specialty}</p>
 
           <h3>{title}</h3>
         </div>
 
         <div className="links">
-          <a href={githubLink} target="_blank" rel="noreferrer">
-            View Code
-          </a>
+          {githubLink && (
+            <a href={githubLink} target="_blank" rel="noreferrer">
+              View Code
+            </a>
+          )}
 
           {liveSiteLink && (
             <a href={liveSiteLink} target="_blank" rel="noreferrer">
-              Live Platform
+              Live Demo
             </a>
           )}
         </div>
@@ -39,7 +42,7 @@ const Project = ({
 
       {imageSrc && (
         <div className="project-image">
-          <img src={imageSrc} alt={`Screenshot of ${title}`} />
+          <img src={imageSrc} alt={`Screenshot of ${title}`} loading={featured ? "eager" : "lazy"} />
         </div>
       )}
 

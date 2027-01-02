@@ -1,6 +1,6 @@
 # Keith Gaines — Portfolio
 
-Personal portfolio website built to showcase software projects, case studies, and technical experience.
+Portfolio of Keith Gaines, Senior Application Engineer specializing in backend engineering, data-intensive systems, and cloud delivery.
 
 **Live Site:** https://keithresume.vercel.app
 
@@ -17,7 +17,7 @@ The site serves as a central location for presenting projects, technical experie
 ## Features
 
 * Responsive design for desktop and mobile devices
-* Project showcase and case study sections
+* Featured PaymentsOps, Photosnap, StreamerOps (public demo only), and Galleria project summaries
 * External links to GitHub repositories and live applications
 * Contact and professional profile links
 * Simple and maintainable component structure
